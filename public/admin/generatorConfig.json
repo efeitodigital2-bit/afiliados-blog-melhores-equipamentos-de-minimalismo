@@ -1,0 +1,31 @@
+{
+  "theme": "melhores equipamentos de minimalismo",
+  "categories": [
+    {
+      "value": "melhores-equipamentos-de-minimalismo",
+      "label": "Melhores equipamentos de minimalismo"
+    },
+    {
+      "value": "dicas",
+      "label": "Dicas de Melhores equipamentos de minimalismo"
+    },
+    {
+      "value": "analises",
+      "label": "Análises e Guias"
+    }
+  ],
+  "images": [
+    {
+      "value": "/recommended-melhores-equipamentos-de-minimalismo-1.jpg",
+      "label": "Melhores equipamentos de minimalismo Premium"
+    },
+    {
+      "value": "/recommended-melhores-equipamentos-de-minimalismo-2.jpg",
+      "label": "Melhores equipamentos de minimalismo Custo-Benefício"
+    },
+    {
+      "value": "/recommended-melhores-equipamentos-de-minimalismo-3.jpg",
+      "label": "Melhores Melhores equipamentos de minimalismo"
+    }
+  ]
+}
